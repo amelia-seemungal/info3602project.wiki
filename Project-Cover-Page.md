@@ -1,7 +1,5 @@
-# Project: Infographics and Testimonials
+Project: Infographics and Testimonials
 
+Domain: local small business
 
-# Domain: local small business
-
-
-# Name: The Chandler
+Name: The Chandler

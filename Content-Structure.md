@@ -1,4 +1,4 @@
-## Site Map and Content Type:
+## Site Map and Content Type
 
 Our site map with respective content type includes:
 
@@ -15,6 +15,6 @@ Our site map with respective content type includes:
 * **Login/Sign Up:** Options for customers to login to their or sign up for an account on our website.
 
 
-## Page Templates:
+## Page Templates
 
 **Home Page Template:** Consistent header and footer with navigation links. Content area for text, images, and embedded media which highlight ingredients, fragrances and testimonials. The testimonials are placed in a slider with images in the background of each testimonial.

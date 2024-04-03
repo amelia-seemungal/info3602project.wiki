@@ -1,5 +1,3 @@
-# Website Goals:
-
 **Intended Audience:** The primary audience for The Chandler's website is likely to be candle and soap enthusiasts, as well as individuals interested in handmade, artisanal products. Our audience may include consumers who are environmentally conscious or interested in natural ingredients as we emphasize sustainability and the use of natural ingredients.
 
 **Purpose of Website:** The purpose of The Chandler's website is to serve as a platform for sharing information about handmade candles and soaps. While it does not contain an e-commerce aspect, its primary goal is to showcase products, educate visitors about the ingredients, fragrances and production process in the form of infographics, as well as highlight customer testimonials. Our website aims to establish credibility and trust with potential customers through informative content and positive reviews.

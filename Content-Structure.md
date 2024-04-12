@@ -4,21 +4,22 @@ Our site map with respective content type includes:
 
 * **Home Page:** Introduction to The Chandler including a brief paragraph about our chosen domain.
 * **Our Products:** Sections dedicated to different products such as candles and soaps.
-* **Our Candles: A child page of the Our Products page which features only candles, with scent notes and ingredients, and relationships connecting it to custom fields.
-* ** Our Soaps: A child page of the Our Products page which features only soaps, with scent notes and ingredients, and relationships connecting it to custom fields.
+* **Our Candles:** A child page of the Our Products page which features only candles, with scent notes and ingredients, and relationships connecting it to custom fields.
+* ** Our Soaps:** A child page of the Our Products page which features only soaps, with scent notes and ingredients, and relationships connecting it to custom fields.
 * **Our Process:** A walkthrough of the production process, presented in an infographic format. Ingredients and Fragrances are children pages in the parent page, Our Process.
 * **Ingredients:** Detailed information about the ingredients used in the soaps, presented in an infographic format.
 * **Fragrances:** Detailed information about the different fragrances used in candles, presented in an blog format.
 * **Customer Appreciate:** Customer reviews and testimonials highlighting the quality and satisfaction with The Chandler's products.
 * **Contact Us:** Contact information such as address and telephone number, embedded Google Map, two separate forms, one to send us a message and another to register for a sample box. 
 * **Test Your Knowledge:** An interactive feature which allows site visitors to partake in a fun quiz to test how many facts they know about candles and soaps. As well as a chat bot which collects customer responses.
-* **Login/Sign Up:** Options for customers to login to their account or sign up for an account on our website.
+* **Login/Register:** Options for customers to login to their account or sign up for an account on our website.
+* **Account:** Only when a user is logged in can they view this page, user is able to update account by changing their name and password.
 
 
 ## Page Templates
-Single Candle
-Single Soap
-Single Testimonial 
-Single Process 
-Single Ingredients 
-Single FAQ 
+*Single Candle
+*Single Soap
+*Single Testimonial 
+*Single Process 
+*Single Ingredients 
+*Single FAQ 

@@ -25,3 +25,4 @@ Our site map with respective content type includes:
 *Single Process 
 *Single Ingredients 
 *Single FAQ 
+* The custom queries were in the form of templates which we found works best for us, although there are templates which are similar in layout such as the Single Candle and Single Soap, we decided on giving each page their own individual template. This creates an opportunity more customization to be done to an individual page.

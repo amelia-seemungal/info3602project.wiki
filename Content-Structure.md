@@ -15,6 +15,8 @@ Our site map with respective content type includes:
 * **Login/Register:** Options for customers to login to their account or sign up for an account on our website.
 * **Account:** Only when a user is logged in can they view this page, user is able to update account by changing their name and password.
 
+![image](https://github.com/amelia-seemungal/info3602project/assets/97977334/9f467238-9883-467d-8f34-dda14ecd805e)
+
 
 ## Page Templates
 *Single Candle

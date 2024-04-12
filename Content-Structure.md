@@ -5,7 +5,7 @@ Our site map with respective content type includes:
 * **Home Page:** Introduction to The Chandler including a brief paragraph about our chosen domain.
 * **Our Products:** Sections dedicated to different products such as candles and soaps.
 * **Our Candles:** A child page of the Our Products page which features only candles, with scent notes and ingredients, and relationships connecting it to custom fields.
-* ** Our Soaps:** A child page of the Our Products page which features only soaps, with scent notes and ingredients, and relationships connecting it to custom fields.
+* **Our Soaps:** A child page of the Our Products page which features only soaps, with scent notes and ingredients, and relationships connecting it to custom fields.
 * **Our Process:** A walkthrough of the production process, presented in an infographic format. Ingredients and Fragrances are children pages in the parent page, Our Process.
 * **Ingredients:** Detailed information about the ingredients used in the soaps, presented in an infographic format.
 * **Fragrances:** Detailed information about the different fragrances used in candles, presented in an blog format.

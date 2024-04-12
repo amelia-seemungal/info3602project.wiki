@@ -10,6 +10,7 @@ Our site map, along with respective content types, includes:
   * **Ingredients:** Detailed information about the ingredients used in soaps, presented in infographic format.
   * **Fragrances:** Detailed information about the different fragrances used in candles, presented in a blog format.
 * **Customer Appreciation:** Customer reviews and testimonials highlighting the quality and satisfaction with The Chandler's products.
+* **FAQs:** Questions and Answers relating the business, the products and services offered.
 * **Contact Us:** Contact information such as address and telephone number, an embedded Google Map, and two separate forms: one to send us a message and another to register for a sample box.
 * **Test Your Knowledge:** An interactive feature allowing site visitors to participate in a fun quiz to test their knowledge of candles and soaps, along with a chat bot that collects customer responses.
 * **Login/Register:** Options for customers to log in to their account or sign up for an account on our website.

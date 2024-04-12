@@ -1,15 +1,15 @@
 ## Custom Post types, Custom Fields, Relationship:
-* Soap
+### Soap
 * -Custom Field: Main Fragrance, Main Ingredient
 * -Relationship: Related Fragrances, Related Ingredients
-* Candle
+### Candle
 * -Custom Field: Main Fragrance, Main Ingredient
 * -Relationship: Related Fragrances, Related Ingredients 
-* Faq
+### Faq
 * -Question, Answer
-* Testimonial
+### Testimonial
 * -Reviewer Name, Review/Testimonial, Rating
-* Our-process
+### Our-process
 * -Custom Filed: Amazon
-* Ingredient
+### Ingredient
 * -Custom Filed: Video Source
